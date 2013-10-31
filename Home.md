@@ -8,7 +8,7 @@ The file structure is as follows:
   <li>source        // source files</li>
   <li>app.js	    // controler</li>
   <li>Gruntfile.js  //</li>
-  <li>node_modules  // all modules related to theproject - npm install (with no args in a package dir)
+  <li>node_modules  // all modules related to the project - npm install (with no args in a package dir)
     <br/>Modules:
     <ul>
       <li>grunt-contrib-clean</li>
@@ -21,7 +21,7 @@ The file structure is as follows:
       <li>grunt</li>
     </ul>
   </li>
-  <li>package.json  // Project's metadata which is stored by npm, for more information checkout http://package.json.nodejitsu.com/  
+  <li>package.json  // Project's metadata which is stored by npm, for more information visit [package.json](http://package.json.nodejitsu.com/)  
     <br/>devDependencies:<br/>
     <ul>
       <li>grunt</li> 
