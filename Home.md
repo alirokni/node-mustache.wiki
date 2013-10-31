@@ -1,6 +1,5 @@
-rokni-net
-=========
-
+# rokni-net; node.js and mustache
+***
 This is a repository of server side templating with node.js and mustache
 
 The file structure is as follows:
