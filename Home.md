@@ -8,7 +8,7 @@ The file structure is as follows:
   <li>source        // source files</li>
   <li>app.js	    // controler</li>
   <li>Gruntfile.js  //</li>
-  <li>node_modules  // all modules related to the project - `npm install (with no args in a package dir)`
+  <li>node_modules  // all modules related to the project - npm install (with no args in a package dir)
     <br/>Modules:
     <ul>
       <li>grunt-contrib-clean</li>
