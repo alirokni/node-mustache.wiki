@@ -20,7 +20,7 @@ The file structure is as follows:
       <li>grunt-contrib-less</li>
       <li>grunt-contrib-uglify</li>
       <li>grunt-contrib-watch</li>
-      <li>mustache</li>
+      <li>mustache <sup>*</sup></li>
     </ul>
   </li>
   <li>package.json  // Project's metadata which is stored by npm, for more information visit (http://package.json.nodejitsu.com)
@@ -38,4 +38,6 @@ The file structure is as follows:
     </ul>
   </li>
 </ol>
-
+<p>
+<sup>*</sup> If there is an issue with revision of mustache while npm install, remove mustache from package.json dependencies -line 8- 
+</p>
