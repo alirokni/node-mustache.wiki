@@ -1,4 +1,4 @@
-## rokni-net; node.js and mustache
+## node-mustache; node.js and mustache
 ***
 This is a repository of server side templating with node.js and mustache
 
