@@ -40,4 +40,5 @@ The file structure is as follows:
 </ol>
 <p>
 <sup>*</sup> If there is an issue with revision of mustache while npm install, remove mustache from package.json dependencies -line 8- 
+<sup>*</sup> app.js may refer to deprecated methods (sys/fs.exists)-v6.4.0-
 </p>
