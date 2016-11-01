@@ -40,9 +40,10 @@ The file structure is as follows:
 </ol>
 <p>
 
-- <sup>*</sup> If there is an issue with revision of mustache while npm install, remove mustache from package.json dependencies -line 8- 
+<ul>
+      <li><sup>*</sup> If there is an issue with revision of mustache while npm install, remove mustache from package.json dependencies -line 8- </li>
 
-- <sup>*</sup> app.js may refer to deprecated methods (e.g. sys/fs.exists), it will be updated every now and then (v6.4.0)
+      <li><sup>*</sup> app.js may refer to deprecated methods (e.g. sys/fs.exists), it will be updated every now and then (v6.4.0)
 
-- As of 10/31/2016, I tested running grunt and node app.js. Besides grunt-contrib-imagemin which I commented out in grunt.registerTask, I have installed compatible version of grunt-contrib-less(1.4.0). 
+      <li>As of 10/31/2016, I tested running grunt and node app.js. <del>Besides grunt-contrib-imagemin which I commented out in grunt.registerTask,</del> I have installed compatible version of grunt-contrib-less(1.4.0).  </li>
 </p>
